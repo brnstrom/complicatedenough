@@ -1,0 +1,17 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" fill="#0E1B35"/>
+  <circle cx="207" cy="282" r="151" fill="#16355F"/>
+  <circle cx="670" cy="219" r="172" fill="#112847"/>
+  <path d="M157 351C232 182 376 125 503 163C635 202 721 186 840 107" stroke="#9EF0C5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M143 385C242 261 370 246 456 291C559 345 671 340 822 266" stroke="#79D0FF" stroke-width="5" stroke-dasharray="10 12" stroke-linecap="round"/>
+  <g fill="#FFCF7A">
+    <circle cx="201" cy="286" r="12"/>
+    <circle cx="291" cy="220" r="10"/>
+    <circle cx="404" cy="198" r="10"/>
+    <circle cx="527" cy="236" r="11"/>
+    <circle cx="640" cy="214" r="10"/>
+    <circle cx="767" cy="159" r="10"/>
+  </g>
+  <text x="56" y="473" fill="#F3F8FF" font-family="Inter, sans-serif" font-size="36" font-weight="700">Ecology &amp; evolution</text>
+  <text x="56" y="509" fill="#B8C6E8" font-family="Inter, sans-serif" font-size="22">Traits, interactions, structure, adaptation</text>
+</svg>

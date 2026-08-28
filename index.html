@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complicated Enough — Åke Brännström</title>
+  <meta name="description" content="Research website draft for Åke Brännström: mathematical models for complex systems, from ecology and evolution to infectious diseases, eDNA, and efficient simulation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <a href="#top" class="brand-mark">Complicated Enough</a>
+        <div class="brand-sub">Åke Brännström</div>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="site-nav">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Current work</a>
+        <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching &amp; service</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Mathematical models for complex systems</p>
+          <h1>Models that are <span>just complicated enough.</span></h1>
+          <p class="lede">
+            I develop and analyze mathematical models that sit between elegant theory and detailed simulation:
+            rich enough to capture important mechanisms, structured enough to understand.
+          </p>
+          <p class="hero-text">
+            Much of my work has grown from ecology and evolution, but the same modelling philosophy now extends
+            into infectious diseases, biodiversity change inferred from environmental DNA, and computational
+            methods for efficient individual-based simulation.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#research">Explore research themes</a>
+            <a class="button secondary" href="https://scholar.google.com/citations?user=PetVfGgAAAAJ&amp;hl=sv" target="_blank" rel="noreferrer">Google Scholar</a>
+          </div>
+          <ul class="hero-points">
+            <li>Mechanistic modelling</li>
+            <li>Ecology &amp; evolution</li>
+            <li>Infectious disease dynamics</li>
+            <li>eDNA &amp; data science</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero-complexity.svg" alt="Abstract illustration of mathematical modelling and complex systems" />
+        </div>
+      </section>
+
+      <section id="about" class="section section-tight">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A research profile with a common method rather than a single organism.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card prose-card">
+            <p>
+              My research is driven by a simple question: <strong>how can we make complex systems understandable
+              without making them trivial?</strong> I am especially drawn to problems in the middle ground between
+              very simple theory and highly detailed simulation—problems where mathematics can still reveal why a
+              system behaves as it does.
+            </p>
+            <p>
+              This perspective has shaped work on eco-evolutionary dynamics, adaptive dynamics, food webs,
+              structured populations, forest and vegetation dynamics, epidemiology, systemic risk, and, more
+              recently, biodiversity monitoring using airborne eDNA. The application areas vary; the underlying
+              style of work is surprisingly consistent.
+            </p>
+            <p>
+              I am currently particularly interested in three directions: <strong>infectious disease dynamics</strong>,
+              <strong>long-term biodiversity change revealed by eDNA</strong>, and <strong>computational methods that
+              make individual-based models far more efficient</strong>.
+            </p>
+          </div>
+          <div class="about-card highlight-card">
+            <h3>Research statement in one sentence</h3>
+            <blockquote>
+              I study complex systems through mathematical models that are just complicated enough to capture the
+              mechanisms that matter, and still simple enough to understand.
+            </blockquote>
+            <div class="mini-facts">
+              <div>
+                <span class="mini-label">Core style</span>
+                <strong>Mechanistic modelling</strong>
+              </div>
+              <div>
+                <span class="mini-label">Typical systems</span>
+                <strong>Ecological, epidemiological, data-rich</strong>
+              </div>
+              <div>
+                <span class="mini-label">What ties it together</span>
+                <strong>Tractable complexity</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Research themes</p>
+          <h2>Four connected strands.</h2>
+          <p class="section-intro">
+            Together these themes tell a coherent story: local interactions, structure, and data can make systems
+            behave in surprising ways—and mathematics is one of the best tools we have for understanding them.
+          </p>
+        </div>
+
+        <div class="theme-grid">
+          <article class="theme-card">
+            <img src="assets/theme-ecoevo.svg" alt="Illustration for ecology and evolution theme" />
+            <div class="theme-copy">
+              <h3>Ecology &amp; evolution</h3>
+              <p>
+                A large part of my work has focused on how interactions among individuals generate population,
+                community, and evolutionary dynamics. This includes adaptive dynamics, trait-based interactions,
+                phenotypic plasticity, food webs, and structured populations.
+              </p>
+              <p class="theme-note">Representative ideas: adaptive dynamics, trait-based ecology, emergent structure.</p>
+            </div>
+          </article>
+
+          <article class="theme-card">
+            <img src="assets/theme-infections.svg" alt="Illustration for infectious disease theme" />
+            <div class="theme-copy">
+              <h3>Infectious diseases &amp; spillover</h3>
+              <p>
+                More and more of my recent work has addressed infectious disease dynamics: reconstructing hidden
+                epidemic processes, analysing transmission under environmental change, and studying zoonotic
+                spillover risk through mechanistic models of host behaviour and landscape change.
+              </p>
+              <p class="theme-note">Representative ideas: infection estimation, epidemic dynamics, climate and zoonoses.</p>
+            </div>
+          </article>
+
+          <article class="theme-card">
+            <img src="assets/theme-edna.svg" alt="Illustration for eDNA and biodiversity data theme" />
+            <div class="theme-copy">
+              <h3>eDNA, biodiversity &amp; data science</h3>
+              <p>
+                Through the SweBITS project, I am involved in work that uses long-term airborne environmental DNA
+                to understand biodiversity change through time and space. This is a compelling data-science problem
+                as well as an ecological one: how do we extract meaningful long-term signals from rich, noisy,
+                high-dimensional data?
+              </p>
+              <p class="theme-note">Representative ideas: airborne eDNA, long-term change, biodiversity informatics.</p>
+            </div>
+          </article>
+
+          <article class="theme-card">
+            <img src="assets/theme-simulation.svg" alt="Illustration for simulation methods theme" />
+            <div class="theme-copy">
+              <h3>Efficient simulation methods</h3>
+              <p>
+                I also work on the computational side of modelling, especially methods that make individual-based
+                models more tractable without sacrificing the dynamics one cares about. Recent work includes a
+                trait-discretized tau-leaping framework for eco-evolutionary individual-based models.
+              </p>
+              <p class="theme-note">Representative ideas: individual-based models, acceleration, stochastic simulation.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section section-alt">
+        <div class="section-heading">
+          <p class="eyebrow">Current work</p>
+          <h2>Projects and directions I am actively excited about.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card wide">
+            <div class="project-copy">
+              <h3>SweBITS: biodiversity in time and space</h3>
+              <p>
+                SweBITS uses a remarkable archive of weekly air-filter samples collected across Sweden since the
+                1960s to reconstruct long-term biodiversity change from airborne environmental DNA. The project
+                combines sequencing, ecological interpretation, and integrative analysis with climate and land-use
+                data.
+              </p>
+              <p>
+                For me, this work sits at a particularly interesting interface: ecology, data science, statistical
+                thinking, and the challenge of inferring long-term ecological change from complex molecular data.
+              </p>
+              <a class="text-link" href="https://www.swebits.se/" target="_blank" rel="noreferrer">Visit SweBITS ↗</a>
+            </div>
+            <div class="project-visual">
+              <img src="assets/project-swebits.svg" alt="Abstract eDNA and biodiversity visual" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Infectious disease dynamics</h3>
+            <p>
+              Recent work has included methods for estimating infections from reported deaths, climate-linked
+              disease dynamics, and models of zoonotic spillover. I see this strand as a natural extension of my
+              long-standing interest in structured, stochastic, and data-constrained systems.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3>Faster individual-based simulation</h3>
+            <p>
+              A current computational strand explores how to make eco-evolutionary individual-based models run much
+              more efficiently. The trait-discretized tau-leaping preprint develops one such route: preserving the
+              essential stochastic dynamics while reducing computational cost substantially.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="publications" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected publications</p>
+          <h2>Illustrative rather than exhaustive.</h2>
+          <p class="section-intro">
+            A fuller list belongs on Google Scholar. Here the aim is to showcase the breadth of themes while keeping
+            a coherent narrative.
+          </p>
+        </div>
+
+        <div class="pub-grid">
+          <article class="pub-card featured">
+            <span class="pub-tag">Methods</span>
+            <h3>Finding analytical approximations for discrete, stochastic, individual-based models of ecology</h3>
+            <p class="pub-meta">The American Naturalist, 2023</p>
+            <p>How can richly specified individual-based models be approximated analytically without losing the dynamics we care about?</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Infectious diseases</span>
+            <h3>A Method for Estimating the Number of Infections From the Reported Number of Deaths</h3>
+            <p class="pub-meta">Frontiers in Public Health, 2022</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Spillover</span>
+            <h3>Modelling land use-induced foraging distributions of flying foxes and emerging spillover risks</h3>
+            <p class="pub-meta">One Health, 2026</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Conceptual synthesis</span>
+            <h3>Organizing principles for vegetation dynamics</h3>
+            <p class="pub-meta">Nature Plants, 2020</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Eco-evolution</span>
+            <h3>The Hitchhiker’s Guide to Adaptive Dynamics</h3>
+            <p class="pub-meta">Games, 2013</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Species interactions</span>
+            <h3>Space race functional responses</h3>
+            <p class="pub-meta">Proceedings of the Royal Society B, 2015</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Current preprint</span>
+            <h3>A trait-discretized tau-leaping method for eco-evolutionary individual-based models with continuous trait values</h3>
+            <p class="pub-meta">Preprint</p>
+          </article>
+
+          <article class="pub-card">
+            <span class="pub-tag">Current preprints</span>
+            <h3>Airborne eDNA and long-term biodiversity change in Sweden</h3>
+            <p class="pub-meta">SweBITS-related work</p>
+          </article>
+        </div>
+
+        <div class="centered-action">
+          <a class="button secondary" href="https://scholar.google.com/citations?user=PetVfGgAAAAJ&amp;hl=sv" target="_blank" rel="noreferrer">See full publication list</a>
+        </div>
+      </section>
+
+      <section id="teaching" class="section section-alt">
+        <div class="section-heading">
+          <p class="eyebrow">Teaching &amp; academic service</p>
+          <h2>Important, but intentionally secondary on this site.</h2>
+        </div>
+
+        <div class="twocol-grid">
+          <article class="simple-card">
+            <h3>Teaching</h3>
+            <p>
+              I teach in areas connected to mathematical modelling and interdisciplinary mathematics. My teaching
+              style reflects the same values as my research: clarity, structure, and enough complexity to make the
+              problem interesting.
+            </p>
+            <ul>
+              <li>Mathematical modelling</li>
+              <li>Mathematical biology</li>
+              <li>Interdisciplinary methods</li>
+            </ul>
+            <p class="small-note">This section can easily be expanded later with named courses, supervision, or teaching materials.</p>
+          </article>
+          <article class="simple-card">
+            <h3>Academic leadership &amp; service</h3>
+            <p>
+              I contribute to the academic environment through interdisciplinary work, programme and departmental
+              responsibilities, collaboration building, and service that supports research and education.
+            </p>
+            <ul>
+              <li>Interdisciplinary mathematics</li>
+              <li>Collaboration across departments and domains</li>
+              <li>Academic service, reviewing, and research support</li>
+            </ul>
+            <p class="small-note">I would describe this section as “leadership &amp; service”, not “admin”.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch.</h2>
+        </div>
+        <div class="contact-card">
+          <div>
+            <h3>Åke Brännström</h3>
+            <p>Professor of Interdisciplinary Mathematics<br />Umeå University</p>
+            <p>
+              <a href="mailto:ake.brannstrom@umu.se">ake.brannstrom@umu.se</a><br />
+              <a href="https://www.umu.se/personal/ake-brannstrom/" target="_blank" rel="noreferrer">Umeå University profile ↗</a><br />
+              <a href="https://scholar.google.com/citations?user=PetVfGgAAAAJ&amp;hl=sv" target="_blank" rel="noreferrer">Google Scholar ↗</a>
+            </p>
+          </div>
+          <div class="contact-note">
+            <p>
+              This site is designed as a lightweight, static, GitHub-friendly homepage: easy to maintain, easy to
+              version, and easy to expand.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Åke Brännström — Complicated Enough.</p>
+      <p class="footer-note">Draft static site concept prepared for GitHub Pages and a custom domain.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

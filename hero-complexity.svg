@@ -1,0 +1,51 @@
+<svg width="1200" height="980" viewBox="0 0 1200 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="980" rx="40" fill="#0A1530"/>
+  <circle cx="860" cy="226" r="180" fill="url(#g1)" opacity="0.75"/>
+  <circle cx="345" cy="660" r="220" fill="url(#g2)" opacity="0.55"/>
+  <path d="M142 704C280 486 482 377 676 396C831 410 978 548 1058 753" stroke="#79D0FF" stroke-opacity="0.5" stroke-width="3" stroke-dasharray="8 12"/>
+  <path d="M143 727C300 593 448 547 576 553C713 559 820 620 1046 794" stroke="#9EF0C5" stroke-opacity="0.5" stroke-width="3" stroke-dasharray="8 12"/>
+  <g opacity="0.8">
+    <rect x="132" y="120" width="418" height="234" rx="24" fill="#0F2142" stroke="#173768"/>
+    <text x="170" y="183" fill="#DFF1FF" font-family="Inter, sans-serif" font-size="28" font-weight="700">From individuals</text>
+    <text x="170" y="228" fill="#B8C6E8" font-family="Inter, sans-serif" font-size="22">traits • interactions • stochasticity</text>
+    <g fill="#79D0FF">
+      <circle cx="194" cy="279" r="8"/>
+      <circle cx="255" cy="248" r="8"/>
+      <circle cx="325" cy="285" r="8"/>
+      <circle cx="396" cy="257" r="8"/>
+      <circle cx="463" cy="292" r="8"/>
+    </g>
+    <path d="M194 279L255 248L325 285L396 257L463 292" stroke="#79D0FF" stroke-width="3"/>
+  </g>
+  <g opacity="0.95">
+    <rect x="628" y="460" width="418" height="242" rx="24" fill="#12274B" stroke="#204579"/>
+    <text x="667" y="521" fill="#F2FAFF" font-family="Inter, sans-serif" font-size="28" font-weight="700">To systems</text>
+    <text x="667" y="566" fill="#B8C6E8" font-family="Inter, sans-serif" font-size="22">structure • feedbacks • emergent patterns</text>
+    <path d="M689 640C728 599 802 593 846 629C888 663 952 666 987 622" stroke="#9EF0C5" stroke-width="8" stroke-linecap="round"/>
+    <path d="M692 655H992" stroke="#2A4A7A" stroke-width="2" stroke-dasharray="10 10"/>
+    <g fill="#FFCF7A">
+      <circle cx="705" cy="655" r="6"/>
+      <circle cx="772" cy="655" r="6"/>
+      <circle cx="839" cy="655" r="6"/>
+      <circle cx="906" cy="655" r="6"/>
+      <circle cx="973" cy="655" r="6"/>
+    </g>
+  </g>
+  <g>
+    <path d="M480 188L598 320" stroke="#FFCF7A" stroke-width="4" stroke-dasharray="10 10"/>
+    <circle cx="598" cy="320" r="18" fill="#FFCF7A"/>
+    <circle cx="598" cy="320" r="42" stroke="#FFCF7A" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+  <text x="121" y="900" fill="#EAF1FF" font-family="IBM Plex Serif, serif" font-size="40" font-weight="700">Complicated enough.</text>
+  <text x="121" y="936" fill="#B8C6E8" font-family="Inter, sans-serif" font-size="22">Mathematical models for complex systems</text>
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 226) rotate(90) scale(180)">
+      <stop stop-color="#79D0FF"/>
+      <stop offset="1" stop-color="#79D0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(345 660) rotate(90) scale(220)">
+      <stop stop-color="#9EF0C5"/>
+      <stop offset="1" stop-color="#9EF0C5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

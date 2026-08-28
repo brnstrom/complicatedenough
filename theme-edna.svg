@@ -1,0 +1,19 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" fill="#0D1830"/>
+  <circle cx="166" cy="130" r="130" fill="#122A50"/>
+  <circle cx="824" cy="405" r="134" fill="#143055"/>
+  <rect x="114" y="113" width="186" height="270" rx="24" fill="#12274A" stroke="#1C3F70"/>
+  <rect x="145" y="148" width="124" height="164" rx="18" fill="#0E1B35" stroke="#79D0FF" stroke-width="3"/>
+  <path d="M169 179H245M169 211H245M169 243H245M169 275H245" stroke="#3A6594" stroke-width="3" stroke-linecap="round"/>
+  <path d="M367 170C437 132 506 141 575 171C641 201 702 194 794 145" stroke="#79D0FF" stroke-width="5" stroke-dasharray="10 12"/>
+  <path d="M367 238C436 203 507 219 567 245C649 281 717 285 798 228" stroke="#9EF0C5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M367 311C448 280 524 305 597 344C654 374 731 382 811 354" stroke="#FFCF7A" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#F3F8FF">
+    <circle cx="410" cy="170" r="9"/>
+    <circle cx="520" cy="154" r="9"/>
+    <circle cx="625" cy="192" r="9"/>
+    <circle cx="735" cy="180" r="9"/>
+  </g>
+  <text x="56" y="468" fill="#F3F8FF" font-family="Inter, sans-serif" font-size="36" font-weight="700">eDNA, biodiversity &amp; data science</text>
+  <text x="56" y="505" fill="#B8C6E8" font-family="Inter, sans-serif" font-size="22">Long-term signals from molecular archives</text>
+</svg>
