@@ -1,33 +1,36 @@
-# Complicated Enough
+# brannstrom.org
 
-Static one-page academic website draft for **Åke Brännström**.
+Personal research site for Åke Brännström. One HTML file, no build step, no
+JavaScript and no web fonts.
 
 ## Files
 
-- `index.html` — main single-page site
-- `styles.css` — site styling
-- `script.js` — small navigation/year script
-- `assets/` — SVG illustrations created for the site
-- `CNAME` — custom domain placeholder for GitHub Pages
-- `.nojekyll` — ensures GitHub Pages serves files as-is
+| File | What it is |
+| --- | --- |
+| `index.html` | The whole site, styling included. |
+| `images/ake-portrait.jpg` | Portrait from the Umeå University staff page. |
+| `favicon.svg` | Small branching symbol for the browser tab. |
+| `figure-branching.py` | Draws the branching figure on the page. Not needed to run the site. |
+| `CNAME` | Custom domain for GitHub Pages (brannstrom.org). |
 
-## Suggested deployment
+## Publishing with GitHub Pages
 
-### GitHub Pages
-1. Create a new GitHub repository, e.g. `complicated-enough`.
-2. Upload all files in this folder to the repository root.
-3. In GitHub: **Settings → Pages**.
-4. Set **Source** to `Deploy from a branch`.
-5. Choose the `main` branch and `/root` folder.
-6. Point the custom domain to `complicatedenough.com`.
+1. Settings, Pages: deploy from branch `main`, folder `/ (root)`.
+2. Custom domain: `brannstrom.org`, then tick Enforce HTTPS once the certificate is issued.
+3. DNS at TierraNet (the domain's registrar and name servers): four A records for
+   `brannstrom.org` pointing to GitHub Pages' addresses, and a CNAME record for `www`
+   pointing to `brnstrom.github.io`. GitHub's help page "Managing a custom domain for
+   your GitHub Pages site" lists the current addresses.
 
-## Good first edits
+## Updating the figure
 
-- Replace the short teaching/service placeholders with named courses and roles.
-- Add or remove publications to sharpen the story.
-- Add a downloadable CV if desired.
-- Add Google Analytics or Plausible only if you care about traffic.
+`python3 figure-branching.py > figure.svg`, then replace the `<svg>` inside
+`<figure class="fig">` in `index.html`.
 
-## Domain note
+## Before going live
 
-If you use a custom domain, update the `CNAME` file accordingly.
+- The People lists have names and years but no links or current positions.
+- Check Henrik Sjödin's year. The CVs disagree, 2013 or 2014.
+- Two research-group links point at Swedish pages on umu.se.
+- The files from the first draft (`styles.css`, `script.js`, the `*.svg` theme
+  images and `download`) are no longer used and can be deleted.
