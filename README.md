@@ -32,5 +32,3 @@ JavaScript and no web fonts.
 - The People lists have names and years but no links or current positions.
 - Check Henrik Sjödin's year. The CVs disagree, 2013 or 2014.
 - Two research-group links point at Swedish pages on umu.se.
-- The files from the first draft (`styles.css`, `script.js`, the `*.svg` theme
-  images and `download`) are no longer used and can be deleted.
