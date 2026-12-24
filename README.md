@@ -30,5 +30,4 @@ JavaScript and no web fonts.
 ## Before going live
 
 - The People lists have names and years but no links or current positions.
-- Check Henrik Sjödin's year. The CVs disagree, 2013 or 2014.
 - Two research-group links point at Swedish pages on umu.se.
