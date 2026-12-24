@@ -30,4 +30,3 @@ JavaScript and no web fonts.
 ## Before going live
 
 - The People lists have names and years but no links or current positions.
-- Two research-group links point at Swedish pages on umu.se.
